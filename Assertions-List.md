@@ -12,7 +12,7 @@
 - `assertInstanceOf(expected, actual, msg?: string)`
 - `expectException(exceptionClass, msg?: string)`
 
-# AbstractDocumentTestCase Assertions
+# AbstractDomTestCase Assertions
 
 AbstractDocumentTestCase extend AbstractUnitTestCase with next suitable for DOM testing assertions: 
 
